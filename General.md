@@ -1,4 +1,11 @@
-## Initial Arch Linux LXC setup
+## Contents
+1. [Arch Linux LXC](#Arch-Linux-LXC)
+    - [Initial setup](#initial-setup)
+    - [Troubleshooting](#troubleshooting)
+
+
+## Arch Linux LXC
+### Initial setup
 ```
 > pacman-key --init
 > pacman-key --populate archlinux
@@ -21,9 +28,9 @@
 start and enable docker
 ```
 
-## Troubleshooting
+### Troubleshooting
 
-### if getting shim error with docker containers
+**if getting shim error with docker containers**
 
 in proxmox: datacenter > nodes > pve > shell
 
