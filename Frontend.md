@@ -4,7 +4,7 @@
 3. [Kavita](#Kavita)
 4. [Gitea](#Gitea)
 
-### [Authentik](https://github.com/goauthentik/authentik) - SSO
+## [Authentik](https://github.com/goauthentik/authentik) - SSO
 <details open>
 <summary><b>Compose snippet</b></summary>
 
@@ -79,7 +79,7 @@ services:
 
 </details>
 
-### [Jellyfin](https://github.com/jellyfin/jellyfin) - Netflix like media player
+## [Jellyfin](https://github.com/jellyfin/jellyfin) - Netflix like media player
 <details open>
 <summary><b>Compose snippet</b></summary>
 
@@ -102,7 +102,7 @@ services:
 </details>
 
 
-### [Kavita](https://github.com/Kareadita/kavita) - Book library
+## [Kavita](https://github.com/Kareadita/kavita) - Book library
 <details open>
 <summary>Compose snippet</b></summary>
 
@@ -124,7 +124,7 @@ services:
 
 </details>
 
-### [Gitea](https://github.com/go-gitea/gitea) - Git server
+## [Gitea](https://github.com/go-gitea/gitea) - Git server
 <details open>
 <summary><b>Compose snippet</b></summary>
 
